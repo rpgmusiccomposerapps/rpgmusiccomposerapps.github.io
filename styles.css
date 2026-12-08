@@ -1,0 +1,193 @@
+:root {
+  --green: #0e6b4f;
+  --green-ink: #083d2e;
+  --amber: #f99d18;
+  --ink: #1a2e26;
+  --muted: #3e564c;
+  --paper: #fbf6ec;
+  --card: #ffffff;
+  --line: #e6dccb;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.6;
+  font-size: 1.05rem;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: var(--green);
+  text-underline-offset: 0.15em;
+}
+
+a:hover {
+  color: var(--green-ink);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.wrap {
+  width: min(40rem, calc(100% - 2.5rem));
+  margin-inline: auto;
+}
+
+.site-header {
+  background: var(--green);
+  color: #fff;
+  border-bottom: 4px solid var(--amber);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 4.5rem;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  font-size: 1.15rem;
+}
+
+.brand:hover {
+  color: #fff;
+}
+
+.brand img,
+.app-mark,
+.policy-mark {
+  border-radius: 12px;
+}
+
+.brand img {
+  width: 44px;
+  height: 44px;
+}
+
+main {
+  padding: 2.75rem 0 3.5rem;
+}
+
+h1 {
+  margin: 0 0 0.4rem;
+  font-size: clamp(1.85rem, 4vw, 2.35rem);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
+h2 {
+  margin: 2rem 0 0.6rem;
+  font-size: 1.2rem;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  color: var(--green-ink);
+}
+
+.lede,
+.updated {
+  margin: 0;
+  color: var(--muted);
+}
+
+.app-card {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1rem 1.15rem;
+  align-items: start;
+  margin-top: 1.75rem;
+  padding: 1.15rem 1.2rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--amber);
+  border-radius: 16px;
+}
+
+.app-mark {
+  width: 72px;
+  height: 72px;
+  border-radius: 16px;
+}
+
+.app-card h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.15rem;
+  color: var(--ink);
+}
+
+.app-card p {
+  margin: 0 0 0.75rem;
+}
+
+.contact {
+  margin: 2rem 0 0;
+}
+
+.policy-title {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-bottom: 0.85rem;
+}
+
+.policy-title h1 {
+  margin: 0;
+}
+
+.policy-mark {
+  width: 64px;
+  height: 64px;
+  flex: none;
+}
+
+.policy p,
+.policy li {
+  margin: 0.7rem 0;
+}
+
+.policy ul {
+  margin: 0.4rem 0 0.2rem;
+  padding-left: 1.2rem;
+}
+
+.policy li {
+  padding-left: 0.2rem;
+}
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 1.15rem 0 2rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 520px) {
+  .app-card {
+    grid-template-columns: 1fr;
+  }
+
+  .policy-title {
+    align-items: flex-start;
+  }
+}
