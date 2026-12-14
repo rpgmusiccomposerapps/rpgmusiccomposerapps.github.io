@@ -43,7 +43,7 @@
     <h2>What can leave the phone</h2>
     <p>HearthHaven does not upload your inventory. A few things still use the network, and only for the reason named:</p>
     <ul>
-      <li><strong>Ads on the free plan.</strong> The free plan shows a banner from Google AdMob. When the phone is online, the AdMob SDK contacts Google to request an ad. That request can include technical data Google describes in its own policy (such as device and app information). HearthHaven removes the Advertising ID permission, so the app does not read the advertising ID. Ads may fail to load offline. The inventory still works. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>.</li>
+      <li><strong>Ads on the free plan.</strong> The free plan shows a banner from Google AdMob. When the phone is online, the AdMob SDK contacts Google to request an ad. That request can include technical data Google describes in its own policy (such as device and app information). AdMob may use the device's advertising ID for ads. You can reset or delete the advertising ID in Android settings. Ads may fail to load offline. The inventory still works. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>.</li>
       <li><strong>HearthHaven Pro.</strong> Buying or restoring Pro uses Google Play Billing on the device. Google handles payment. We do not receive your card number. After a successful purchase, the app stores a local flag so Pro keeps working offline. Play's own terms apply to the purchase.</li>
       <li><strong>Scanning.</strong> When you scan an item, a receipt, or a label, the photo is read on the phone with Google ML Kit (text, barcodes, and image labels). The recognition models are not stored in the app. Google Play services downloads them, usually when the app is installed, and runs them on the phone. If a model is not on the phone yet, the app asks Play services to download it and asks you to try again in a moment. HearthHaven does not send the photo, or the text it reads, to a server. You review the suggestions before they are written into the form.</li>
       <li><strong>Files you choose to share or export.</strong> Export, import, PDF, CSV, and Share use the Android share sheet or the folder you pick. The destination is your choice (a drive app, email, a computer). We do not see those copies.</li>
@@ -56,8 +56,9 @@
       <li><strong>Notifications</strong> — optional. Used only for warranty and maintenance reminders scheduled on the phone.</li>
       <li><strong>Camera</strong> — optional, and only if you take a scan inside the app. Denying it does not block the rest of HearthHaven. You can still pick a photo or type the fields. The system photo picker does not give the app access to your gallery.</li>
       <li><strong>Photos and documents</strong> — chosen by you through the in-app camera, the system camera app, the system photo picker, or the file picker. The app copies the file into its private storage.</li>
+      <li><strong>Advertising ID</strong> — AdMob may use the device's advertising ID for ads on the free plan. You can reset or delete it in Android settings.</li>
     </ul>
-    <p>The app does not ask for your contacts, location, microphone, or advertising ID.</p>
+    <p>The app does not ask for your contacts, location, or microphone. AdMob may use the device's advertising ID for ads. You can reset or delete the advertising ID in Android settings.</p>
 
     <h2>Children</h2>
     <p>HearthHaven is a household record-keeping tool. It is not directed at children under 13, and we do not knowingly collect personal information from children.</p>
