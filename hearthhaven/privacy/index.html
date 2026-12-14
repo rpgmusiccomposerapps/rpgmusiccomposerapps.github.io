@@ -22,7 +22,7 @@
       <img class="policy-mark" src="/hearthhaven/icon.png" width="64" height="64" alt="HearthHaven">
       <h1>HearthHaven privacy policy</h1>
     </div>
-    <p class="updated"><strong>Last updated:</strong> December 7, 2026</p>
+    <p class="updated"><strong>Last updated:</strong> December 14, 2026</p>
     <p>HearthHaven is an offline home inventory, warranty, and maintenance log. The short version: the records you type in stay on your phone. There is no HearthHaven account and no HearthHaven server.</p>
 
     <h2>Who this applies to</h2>
@@ -31,7 +31,7 @@
     <h2>Information the app stores on your device</h2>
     <p>When you use HearthHaven, the app saves, only on that device:</p>
     <ul>
-      <li>Item details you enter (name, room, category, brand, model, serial number, purchase date, price, store, notes)</li>
+      <li>Item details you enter (name, room, category, brand, model, serial number, barcode, purchase date, price, store, notes)</li>
       <li>Photos you take or choose (the item, a receipt, a label)</li>
       <li>Documents you attach (PDFs and images, such as manuals)</li>
       <li>Warranty dates and maintenance tasks, including when you mark a task done</li>
@@ -45,6 +45,7 @@
     <ul>
       <li><strong>Ads on the free plan.</strong> The free plan shows a banner from Google AdMob. When the phone is online, the AdMob SDK contacts Google to request an ad. That request can include technical data Google describes in its own policy (such as device and app information). HearthHaven removes the Advertising ID permission, so the app does not read the advertising ID. Ads may fail to load offline. The inventory still works. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>.</li>
       <li><strong>HearthHaven Pro.</strong> Buying or restoring Pro uses Google Play Billing on the device. Google handles payment. We do not receive your card number. After a successful purchase, the app stores a local flag so Pro keeps working offline. Play's own terms apply to the purchase.</li>
+      <li><strong>Scanning.</strong> When you scan an item, a receipt, or a label, the photo is read on the phone with Google ML Kit (text, barcodes, and image labels). The recognition models are not stored in the app. Google Play services downloads them, usually when the app is installed, and runs them on the phone. If a model is not on the phone yet, the app asks Play services to download it and asks you to try again in a moment. HearthHaven does not send the photo, or the text it reads, to a server. You review the suggestions before they are written into the form.</li>
       <li><strong>Files you choose to share or export.</strong> Export, import, PDF, CSV, and Share use the Android share sheet or the folder you pick. The destination is your choice (a drive app, email, a computer). We do not see those copies.</li>
     </ul>
     <p>There is no analytics SDK and no crash-reporting SDK in the app.</p>
@@ -53,7 +54,8 @@
     <ul>
       <li><strong>Internet and network state</strong> — used by AdMob (and by Play services for billing). The inventory does not make its own network calls.</li>
       <li><strong>Notifications</strong> — optional. Used only for warranty and maintenance reminders scheduled on the phone.</li>
-      <li><strong>Photos and documents</strong> — chosen by you through the system photo picker, camera app, or file picker. The app copies the file into its private storage.</li>
+      <li><strong>Camera</strong> — optional, and only if you take a scan inside the app. Denying it does not block the rest of HearthHaven. You can still pick a photo or type the fields. The system photo picker does not give the app access to your gallery.</li>
+      <li><strong>Photos and documents</strong> — chosen by you through the in-app camera, the system camera app, the system photo picker, or the file picker. The app copies the file into its private storage.</li>
     </ul>
     <p>The app does not ask for your contacts, location, microphone, or advertising ID.</p>
 
