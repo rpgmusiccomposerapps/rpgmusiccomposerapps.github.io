@@ -22,55 +22,75 @@
       <img class="policy-mark" src="/hearthhaven/icon.png" width="64" height="64" alt="HearthHaven">
       <h1>HearthHaven privacy policy</h1>
     </div>
-    <p class="updated"><strong>Last updated:</strong> December 14, 2026</p>
-    <p>HearthHaven is an offline home inventory, warranty, and maintenance log. The short version: the records you type in stay on your phone. There is no HearthHaven account and no HearthHaven server.</p>
+
+    <p class="updated"><strong>Last updated:</strong> December 28, 2026</p>
+
+    <p>HearthHaven is a home inventory, warranty, and maintenance log. The records you type are stored on your device; some features use Google services described below. There is no HearthHaven account and no HearthHaven server.</p>
 
     <h2>Who this applies to</h2>
-    <p>This policy describes the HearthHaven Android app published by RMC Apps ("we"). It covers the app itself. It does not cover a file you later email, upload, or copy somewhere else.</p>
+
+    <p>This policy describes the HearthHaven Android app published by the developer named on the Play Store listing ("we"). It covers the app itself. It does not cover a file you later email, upload, or copy somewhere else.</p>
 
     <h2>Information the app stores on your device</h2>
+
     <p>When you use HearthHaven, the app saves, only on that device:</p>
+
     <ul>
       <li>Item details you enter (name, room, category, brand, model, serial number, barcode, purchase date, price, store, notes)</li>
       <li>Photos you take or choose (the item, a receipt, a label)</li>
       <li>Documents you attach (PDFs and images, such as manuals)</li>
       <li>Warranty dates and maintenance tasks, including when you mark a task done</li>
-      <li>Settings such as theme, whether you finished onboarding, and whether HearthHaven Pro is unlocked on this phone</li>
+      <li>Settings such as theme, whether you finished onboarding, whether HearthHaven Pro is unlocked on this phone, the last backup time, the last scan method you chose, and whether the Send to your AI guide has been shown</li>
       <li>Reminder state, so the same notification is not sent twice in one day</li>
+      <li>The age bracket Google Play shared, if it shared one</li>
     </ul>
-    <p>That information is kept in the app's private storage. Android Auto Backup and device-to-device transfer of this data are turned off. If you get a new phone, export a backup from Settings and import it there. Nothing in the inventory is sent to us, because we do not operate a backend for it.</p>
+
+    <p>That information is kept in the app's private storage. Android Auto Backup is turned off, and the app's backup rules exclude app data from cloud backup and from device-to-device transfer. If you get a new phone, export a backup from Settings and import it there. Inventory records are not sent to us, because we do not operate a backend for them.</p>
 
     <h2>What can leave the phone</h2>
-    <p>HearthHaven does not upload your inventory. A few things still use the network, and only for the reason named:</p>
+
+    <p>HearthHaven does not upload your inventory to a HearthHaven server. A few features still use the network, and only for the reason named:</p>
+
     <ul>
-      <li><strong>Ads on the free plan.</strong> The free plan shows a banner from Google AdMob. When the phone is online, the AdMob SDK contacts Google to request an ad. That request can include technical data Google describes in its own policy (such as device and app information). AdMob may use the device's advertising ID for ads. You can reset or delete the advertising ID in Android settings. Ads may fail to load offline. The inventory still works. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>.</li>
-      <li><strong>HearthHaven Pro.</strong> Buying or restoring Pro uses Google Play Billing on the device. Google handles payment. We do not receive your card number. After a successful purchase, the app stores a local flag so Pro keeps working offline. Play's own terms apply to the purchase.</li>
-      <li><strong>Scanning.</strong> When you scan an item, a receipt, or a label, the photo is read on the phone with Google ML Kit (text, barcodes, and image labels). The recognition models are not stored in the app. Google Play services downloads them, usually when the app is installed, and runs them on the phone. If a model is not on the phone yet, the app asks Play services to download it and asks you to try again in a moment. HearthHaven does not send the photo, or the text it reads, to a server. You review the suggestions before they are written into the form.</li>
+      <li><strong>Ads on the free plan.</strong> The free plan shows a banner from Google AdMob. Before ads load, Google's User Messaging Platform may ask for consent where the law requires it. When the phone is online and ads are allowed, AdMob contacts Google to request an ad. That request can include technical data Google describes in its own policy (such as device and app information). Depending on your consent choices, ads may be personalized or non-personalized. AdMob may use the device's advertising ID for ads. You can reset or delete the advertising ID in Android settings. Where Google requires it, Settings shows a Privacy options entry so you can review those choices. Ads may fail to load offline. The inventory still works. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>. If an age range from Google Play indicates a younger user, HearthHaven also tells Google's ad service to treat ad requests as child-directed or under the age of consent and to show only non-personalized ads. These are ad settings; the age range itself is not sent.</li>
+      <li><strong>HearthHaven Pro.</strong> Buying or restoring Pro uses Google Play Billing on the device. Pro is a one-time in-app product listed at $3.99; Google Play shows the local price. Google handles payment. We do not receive your card number. After a successful purchase, the app remembers on this phone that Pro is unlocked, so Pro keeps working offline. Play's own terms apply to the purchase.</li>
       <li><strong>Files you choose to share or export.</strong> Export, import, PDF, CSV, and Share use the Android share sheet or the folder you pick. The destination is your choice (a drive app, email, a computer). We do not see those copies.</li>
+      <li><strong>Scanning.</strong> When you scan an item, a receipt, or a label, the in-app camera (including flash or torch) or a photo you pick is read on the phone with Google ML Kit (text, barcodes, and image labels). The recognition models are not stored in the app. Google Play services downloads them, usually when the app is installed, and runs them on the phone. If a model is not on the phone yet, the app asks Play services to download it and asks you to try again in a moment. HearthHaven does not send the photo, or the text it reads, to a HearthHaven server. You review the suggestions before they are written into the form. When you use <strong>video scanning</strong> to sweep a room, video frames are processed on your phone using bundled Google ML Kit object-detection models (plus on-device text and label recognition). On supported devices, on-device scanning may also use Google's on-device Gemini Nano via Android AICore. That model still runs on the phone. If Gemini Nano is not ready, the app uses the Standard on-device scanner instead. Video frames used for on-device scanning stay on the phone unless you choose Send to your AI. You review the detected items before saving them.</li>
+      <li><strong>Send to your AI.</strong> Send to your AI is the recommended scan option. You pick photos or video frames and share them through Android's share sheet to an AI app you choose (for example Google Gemini). That app's own privacy terms apply. HearthHaven does not send anything itself. You paste the AI's reply back into HearthHaven to import the list, then review every item before it is saved on this phone.</li>
+      <li><strong>Analytics.</strong> The app uses Google Analytics for Firebase. Analytics collection stays off unless Google's consent choices allow it. When the stored age bracket is under 13, collection stays off. When analytics collection is allowed, the app sends pseudonymous app-usage events (such as finishing onboarding, adding an item, exporting a report, requesting a Play review sheet, or upgrading to Pro) and technical app/device identifiers (such as an app instance ID) to Google so we can understand app usage, link ad performance with Google AdMob, and measure Pro upgrades. Inventory contents (item names, photos, receipts, manuals, serial numbers, notes, and prices) are not included in those events. There is no separate analytics switch in Settings. Where Google requires it, Privacy options in Settings lets you review consent choices that also control analytics.</li>
+      <li><strong>Age range from Google Play.</strong> Where the law requires it, HearthHaven asks Google Play whether an age range must be shared. HearthHaven uses Google Play Age Signals and requests an age range only when Play reports that sharing is mandatory. If Play shares a range, the app stores only that age bracket on this phone and uses it to show age-appropriate ads, turn analytics off for children under 13, and skip review or upgrade prompts aimed at children. HearthHaven does not ask you to type or confirm an age, and it does not send the age range to analytics or any HearthHaven server.</li>
+      <li><strong>Play In-App Review.</strong> After a successful save that brings the inventory to 3 or more items, the app may ask Google Play to show the official review sheet. Play decides whether the sheet appears. The app asks at most once every 90 days. If the stored age bracket is under 13, the app does not request that sheet.</li>
     </ul>
-    <p>There is no analytics SDK and no crash-reporting SDK in the app.</p>
+
+    <p>There is no HearthHaven account, no HearthHaven backend server, and no crash reporting in the app.</p>
 
     <h2>Permissions</h2>
+
     <ul>
-      <li><strong>Internet and network state</strong> — used by AdMob (and by Play services for billing). The inventory does not make its own network calls.</li>
-      <li><strong>Notifications</strong> — optional. Used only for warranty and maintenance reminders scheduled on the phone.</li>
-      <li><strong>Camera</strong> — optional, and only if you take a scan inside the app. Denying it does not block the rest of HearthHaven. You can still pick a photo or type the fields. The system photo picker does not give the app access to your gallery.</li>
-      <li><strong>Photos and documents</strong> — chosen by you through the in-app camera, the system camera app, the system photo picker, or the file picker. The app copies the file into its private storage.</li>
+      <li><strong>Internet and network state</strong> — used by AdMob, Play Billing, Firebase Analytics, Google Play Age Signals, and Play In-App Review. The inventory does not make its own network calls.</li>
       <li><strong>Advertising ID</strong> — AdMob may use the device's advertising ID for ads on the free plan. You can reset or delete it in Android settings.</li>
+      <li><strong>Notifications</strong> — optional. Used only for warranty and maintenance reminders scheduled on the phone.</li>
+      <li><strong>Camera</strong> — optional, and only if you take a photo scan or a video scan inside the app. The in-app camera can use flash or torch. Denying camera access does not block the rest of HearthHaven. You can still pick a photo or a video, or type the fields. The system photo picker does not give the app access to your gallery.</li>
+      <li><strong>Photos and documents</strong> — chosen by you through the in-app camera, the system camera app, the system photo picker, or the file picker. The app copies the file into its private storage.</li>
     </ul>
-    <p>The app does not ask for your contacts, location, or microphone. AdMob may use the device's advertising ID for ads. You can reset or delete the advertising ID in Android settings.</p>
+
+    <p>The app does not ask for your contacts, location, or microphone.</p>
 
     <h2>Children</h2>
-    <p>HearthHaven is a household record-keeping tool. It is not directed at children under 13, and we do not knowingly collect personal information from children.</p>
+
+    <p>HearthHaven is a household record-keeping tool. It is not directed at children under 13. Where Google Play shares an age range, the app uses that range only to provide an age-appropriate experience. If the stored range is under 13, ad requests are tagged as child-directed, ads are limited to a G content rating, ads are non-personalized, Firebase Analytics stays off, and the app does not show review or Pro prompts. If the stored range is 13 to 17, ad requests are tagged as under the age of consent, ads are limited to a T content rating, and ads are non-personalized. We do not knowingly collect personal information from children.</p>
 
     <h2>How long data stays</h2>
-    <p>Data stays until you delete an item or task, import a backup (which replaces what is on the phone), or uninstall the app. Uninstalling removes the app's private storage. A backup zip you already exported is yours to keep or delete.</p>
+
+    <p>Data stays until you delete an item or task, import a backup (which replaces what is on the phone), or uninstall the app. Uninstalling removes the app's private storage, including any stored age bracket. A backup zip you already exported is yours to keep or delete.</p>
 
     <h2>Changes</h2>
-    <p>If this policy changes, the updated date above will change and the in-app copy will be updated in a release.</p>
+
+    <p>If this policy changes, we will update the date above and the in-app copy in an app update, and post the new version at the policy link on the Play Store listing.</p>
 
     <h2>Contact</h2>
-    <p>Questions about this policy? Email <a href="mailto:rpgmusiccomposerapps@gmail.com">rpgmusiccomposerapps@gmail.com</a>.</p>
+
+    <p>Email: <code><a href="mailto:rpgmusiccomposerapps@gmail.com">rpgmusiccomposerapps@gmail.com</a></code>.</p>
   </main>
   <footer class="site-footer">
     <div class="wrap"><a href="/">RMC Apps</a></div>
